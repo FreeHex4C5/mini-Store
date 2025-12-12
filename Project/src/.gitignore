@@ -1,0 +1,37 @@
+# Ignore composer vendor folder
+/vendor/
+
+# Ignore dependency lock file (optional)
+composer.lock
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore IDE/editor settings
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+*.idea/
+.vscode/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore cache and session files
+/cache/
+*.session
+
+# Ignore PHPUnit results
+.phpunit.result.cache
+
+# Ignore coverage reports
+/coverage/
+
+# Ignore generated files
+*.zip
+*.tar.gz
+*.sql
